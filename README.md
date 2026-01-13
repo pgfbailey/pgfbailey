@@ -1,16 +1,18 @@
-## Hi there 👋
+# I'm Jessica, a frontend developer from Belgium.
 
-<!--
-**pgfbailey/pgfbailey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## About
+Frontend developer focused on simple, minimalist design.  
+Currently working with CSS, JavaScript, and React, with a long-term goal of growing into full-stack development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Focus
+Frontend development · UX · Performance · Accessibility
+
+---
+
+## Stack
+- Languages: JavaScript, HTML, CSS
+- Frameworks: React
